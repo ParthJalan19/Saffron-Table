@@ -1,0 +1,6 @@
+# robots.txt for Saffron Table Fine Dining
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: http://localhost:5000/sitemap.xml

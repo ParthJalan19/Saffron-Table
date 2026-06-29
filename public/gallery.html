@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Saffron Table Luxury Fine Dining Mumbai</title>
+  <meta name="description" content="Browse the visual gallery of Saffron Table. Explore our food masterpieces, elegant interiors, professional kitchen, private events, and head chef.">
+  
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+  
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <div class="scroll-progress-container">
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+  </div>
+
+  <div id="loader" class="loader-overlay">
+    <div class="loader-logo">Saffron <span>Table</span></div>
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Transparent Sticky Navbar -->
+  <header id="header" class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html">Saffron <span>Table</span></a>
+      </div>
+      <nav>
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item"><a href="about.html">About</a></li>
+          <li class="nav-item"><a href="menu.html">Menu</a></li>
+          <li class="nav-item active"><a href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a href="events.html">Events</a></li>
+          <li class="nav-item"><a href="our-story.html">Our Story</a></li>
+          <li class="nav-item"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a href="reservation.html" class="btn btn-primary btn-gold-glow">Reserve Table</a>
+      </div>
+      <button id="hamburger" class="hamburger" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <nav id="mobile-nav" class="mobile-nav-panel">
+    <ul class="mobile-menu">
+      <li class="mobile-menu-item"><a href="index.html">Home</a></li>
+      <li class="mobile-menu-item"><a href="about.html">About</a></li>
+      <li class="mobile-menu-item"><a href="menu.html">Menu</a></li>
+      <li class="mobile-menu-item"><a href="gallery.html">Gallery</a></li>
+      <li class="mobile-menu-item"><a href="events.html">Events</a></li>
+      <li class="mobile-menu-item"><a href="our-story.html">Our Story</a></li>
+      <li class="mobile-menu-item"><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="reservation.html" class="btn btn-primary" style="margin-top: 1.5rem; width: auto;">Reserve Table</a>
+  </nav>
+
+  <!-- Subpage Hero -->
+  <section class="inner-hero" style="background-image: linear-gradient(rgba(17,17,17,0.7), rgba(17,17,17,0.9)), url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=1600&auto=format&fit=crop&q=80');">
+    <div class="inner-hero-content">
+      <h1 class="inner-hero-title">Visual Splendour</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a> &bull; <span>Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <!-- Category Tabs -->
+      <ul class="gallery-filter-tabs">
+        <li>
+          <button class="gallery-filter-btn active" data-filter="all">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="0.5"/><rect x="9" y="2" width="5" height="5" rx="0.5"/><rect x="2" y="9" width="5" height="5" rx="0.5"/><rect x="9" y="9" width="5" height="5" rx="0.5"/></svg>
+            All
+          </button>
+        </li>
+        <li>
+          <button class="gallery-filter-btn" data-filter="food">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M1 11h14v1H1zm7-8a4.5 4.5 0 0 0-4.5 4.5h9A4.5 4.5 0 0 0 8 3zm0-1a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+            Food
+          </button>
+        </li>
+        <li>
+          <button class="gallery-filter-btn" data-filter="interior">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M8 2a3 3 0 0 0-3 3h6a3 3 0 0 0-3-3zm-1 4h2v7H7V6zM5 14h6v1H5v-1z"/></svg>
+            Interior
+          </button>
+        </li>
+        <li>
+          <button class="gallery-filter-btn" data-filter="kitchen">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M3.5 0a.5.5 0 0 1 .5.5v5.5a2 2 0 0 1-2 2H2v7.5a.5.5 0 0 1-1 0V8H.5a2 2 0 0 1-2-2V.5a.5.5 0 0 1 .5-.5zm10 .5a.5.5 0 0 1 .5.5v5h1.5a.5.5 0 0 1 0 1H14v8.5a.5.5 0 0 1-1 0V7H8.5a.5.5 0 0 1 0-1H13V1a.5.5 0 0 1 .5-.5z"/></svg>
+            Kitchen
+          </button>
+        </li>
+        <li>
+          <button class="gallery-filter-btn" data-filter="events">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M8 0l2.1 4.2 4.6.7-3.3 3.3.8 4.6L8 11.2 3.8 13.4l.8-4.6L1.3 4.9l4.6-.7z"/></svg>
+            Events
+          </button>
+        </li>
+        <li>
+          <button class="gallery-filter-btn" data-filter="chef">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2 1H6a4 4 0 0 0-4 4v1h12v-1a4 4 0 0 0-4-4z"/></svg>
+            Chef
+          </button>
+        </li>
+      </ul>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-masonry">
+        
+        <!-- Interior 1 -->
+        <div class="gallery-masonry-item" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80" alt="Main dining lounge area">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Main Lounge</span>
+          </div>
+        </div>
+        
+        <!-- Food 1 -->
+        <div class="gallery-masonry-item" data-category="food">
+          <img src="assets/images/signature_dish.png" alt="Shahi Saffron Cardamom Dessert">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Cardamom Dessert</span>
+          </div>
+        </div>
+
+        <!-- Kitchen 1 -->
+        <div class="gallery-masonry-item" data-category="kitchen">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&auto=format&fit=crop&q=80" alt="Cooking using modern grills">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Chef's Vault Kitchen</span>
+          </div>
+        </div>
+
+        <!-- Events 1 -->
+        <div class="gallery-masonry-item" data-category="events">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&auto=format&fit=crop&q=80" alt="Banquets Private Event setup">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Event Banquet Room</span>
+          </div>
+        </div>
+
+        <!-- Chef 1 -->
+        <div class="gallery-masonry-item" data-category="chef">
+          <img src="assets/images/chef.png" alt="Executive Chef Ranveer Kapoor">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Ranveer Kapoor</span>
+          </div>
+        </div>
+
+        <!-- Interior 2 -->
+        <div class="gallery-masonry-item" data-category="interior">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop&q=80" alt="Intimate table settings">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Intimate Table Setting</span>
+          </div>
+        </div>
+
+        <!-- Food 2 -->
+        <div class="gallery-masonry-item" data-category="food">
+          <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600&auto=format&fit=crop&q=80" alt="Spiced Kashmiri Lamb Chops">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Lamb Chops</span>
+          </div>
+        </div>
+
+        <!-- Food 3 -->
+        <div class="gallery-masonry-item" data-category="food">
+          <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&auto=format&fit=crop&q=80" alt="Deconstructed Butter Chicken">
+          <div class="gallery-overlay">
+            <span class="gallery-overlay-icon">👁️</span>
+            <span class="gallery-overlay-title">Butter Chicken</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Element -->
+  <div id="lightbox" class="lightbox">
+    <button id="lightbox-close-btn" class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button id="lightbox-prev-btn" class="lightbox-nav-btn lightbox-prev" aria-label="Previous Image">&larr;</button>
+    <button id="lightbox-next-btn" class="lightbox-nav-btn lightbox-next" aria-label="Next Image">&rarr;</button>
+    <div class="lightbox-content-wrapper">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      <div id="lightbox-title" class="lightbox-title"></div>
+    </div>
+  </div>
+
+  <!-- Footer Block -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <a href="index.html">Saffron <span>Table</span></a>
+        </div>
+        <p>Modern Indian Fine Dining. Experience the art of culinary innovation rooted in Indian traditions.</p>
+        <div class="footer-social-links">
+          <a href="#" class="footer-social-link" aria-label="Facebook"><svg width="12" height="12" fill="currentColor" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="Instagram"><svg width="12" height="12" fill="currentColor" viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2s34.4-58 36.2-93.9c2.1-37 2.1-147.8 0-184.8zM402.4 344c-7.9 19.8-23 35-43 43-29.6 11.7-99.9 9-134.4 9s-104.8 2.7-134.4-9c-19.7-7.9-34.9-23-42.9-43-11.7-29.6-9-99.9-9-134.4s-2.7-104.8 9-134.4c7.9-19.7 23-34.9 43-42.9 29.6-11.7 99.9-9 134.4-9s104.8-2.7 134.4 9c19.7 7.9 35 23 43 43 11.7 29.6 9 99.9 9 134.4s2.7 104.8-9 134.4z"/></svg></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter"><svg width="12" height="12" fill="currentColor" viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Book A Table</a></li>
+          <li><a href="events.html">Private Events</a></li>
+          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Opening Hours</h3>
+        <ul>
+          <li><strong>Mon - Fri:</strong> Lunch: 12:30 PM - 3:30 PM</li>
+          <li><strong>Mon - Fri:</strong> Dinner: 7:00 PM - 11:30 PM</li>
+          <li><strong>Sat - Sun:</strong> All Day: 12:00 PM - 12:00 AM</li>
+          <li><em>Valet Parking Available</em></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Contact Info</h3>
+        <ul>
+          <li>📍 Saffron Table, Bandra Kurla Complex, Mumbai, India</li>
+          <li>📞 +91 99999 99999</li>
+          <li>✉️ reservations@saffrontable.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Saffron Table. All Rights Reserved. Designed for Nexovian Technologies.</p>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gsap.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

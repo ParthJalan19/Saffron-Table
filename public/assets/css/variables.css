@@ -1,0 +1,57 @@
+/* Saffron Table - Design Tokens & Custom Variables */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Color Palette */
+  --color-bg: #111111;
+  --color-bg-rgb: 17, 17, 17;
+  --color-primary: #D4AF37;       /* Luxury Gold */
+  --color-primary-rgb: 212, 175, 55;
+  --color-secondary: #7B1E1E;     /* Deep Wine Red */
+  --color-secondary-rgb: 123, 30, 30;
+  --color-cream: #F8F5F0;
+  --color-text: #FFFFFF;
+  --color-text-muted: #A7A7A7;
+  --color-accent: #B8860B;        /* Accent Gold */
+  --color-accent-rgb: 184, 134, 11;
+  --color-card-bg: rgba(25, 25, 25, 0.7);
+  --color-card-border: rgba(212, 175, 55, 0.15);
+  
+  /* Fonts */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-accent: 'Cormorant Garamond', serif;
+
+  /* Typography Scale */
+  --fs-h1: clamp(2.5rem, 5vw + 1rem, 5rem);
+  --fs-h2: clamp(2rem, 3.5vw + 1rem, 3.5rem);
+  --fs-h3: clamp(1.5rem, 2vw + 1rem, 2.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-tiny: 0.75rem;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Transitions */
+  --transition-smooth: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-fast: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-bounce: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Decorative elements */
+  --glass-blur: blur(12px);
+  --gold-glow: 0 0 20px rgba(212, 175, 55, 0.3);
+  --wine-glow: 0 0 20px rgba(123, 30, 30, 0.3);
+  
+  /* Standard Z-Index values */
+  --z-loading: 9999;
+  --z-cursor: 9998;
+  --z-header: 1000;
+  --z-modal: 1010;
+  --z-floating: 500;
+}

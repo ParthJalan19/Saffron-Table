@@ -1,0 +1,16 @@
+# Dependency Directories
+node_modules/
+
+# Local Environment Variables
+.env
+.env.local
+
+# Databases & Backups
+backend/data/mock_db.json
+
+# IDE / OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gemini/

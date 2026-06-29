@@ -1,0 +1,3 @@
+# Netlify redirect rule to proxy API calls to the Render backend service
+# Replace "your-backend-app" with your live Render URL (e.g., saffron-table-backend.onrender.com)
+/api/*  https://your-backend-app.onrender.com/api/:splat  200
