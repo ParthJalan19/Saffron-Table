@@ -2,7 +2,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   // Initialize general behaviors
-  initLoader();
+  // initLoader(); // Removed preloader screen
   // initCustomCursor(); // Removed custom cursor
   initStickyHeader();
   initScrollProgress();

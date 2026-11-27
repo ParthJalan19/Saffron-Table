@@ -3,26 +3,112 @@
 /* Mobile & Small Screens (max-width: 575px) */
 @media (max-width: 575px) {
   :root {
-    --fs-h1: 2.25rem;
-    --fs-h2: 1.75rem;
-    --fs-h3: 1.35rem;
+    --fs-h1: 2rem;
+    --fs-h2: 1.65rem;
+    --fs-h3: 1.25rem;
   }
 
   .section-padding {
-    padding: var(--spacing-md) 0;
+    padding: 3rem 0;
   }
 
   .btn {
-    padding: 0.7rem 1.5rem;
-    font-size: 0.75rem;
-    width: 100%;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.78rem;
     text-align: center;
+  }
+
+  .hero {
+    min-height: 100vh;
+    padding-top: 5.5rem;
+    padding-bottom: 2rem;
+  }
+
+  .hero-container {
+    gap: 1.5rem;
+    width: 92%;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
   }
 
   .hero-btn-container {
     flex-direction: column;
     width: 100%;
-    padding: 0 1rem;
+    max-width: 300px;
+    margin: 0 auto;
+    gap: 0.75rem;
+    padding: 0;
+  }
+
+  .hero-btn-container .btn {
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+  }
+
+  /* Compact 2x2 grid for highlights on mobile so it doesn't overpower the screen */
+  .hero-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem 0.6rem;
+    padding: 0.85rem 0.9rem;
+    width: 100%;
+    max-width: 370px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border-radius: 6px;
+  }
+
+  .highlight-title,
+  .highlight-sub {
+    white-space: normal;
+  }
+
+  .hero-highlight-divider {
+    display: none;
+  }
+
+  .hero-highlight-item {
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .highlight-icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+
+  .highlight-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .highlight-title {
+    font-size: 0.78rem;
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  .highlight-sub {
+    font-size: 0.65rem;
+    line-height: 1.2;
+  }
+
+  .scroll-indicator {
+    display: none;
   }
 
   .nav-cta {
@@ -33,6 +119,21 @@
     font-size: 1.35rem;
   }
 
+  /* Section Header mobile sizing */
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .section-header .subtitle {
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+  }
+
+  .section-header .title {
+    font-size: 1.65rem;
+    line-height: 1.25;
+  }
+
   /* Form spacing adjustments */
   .form-card {
     padding: 2rem 1.2rem;
@@ -40,20 +141,38 @@
 
   /* Menu lists */
   .menu-item-row {
-    flex-direction: column;
-    text-align: center;
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
     gap: 1rem;
-    padding-bottom: 2rem;
+    padding-bottom: 1.5rem;
   }
 
   .menu-item-img {
-    margin: 0 auto;
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    margin: 0;
   }
 
   .menu-item-head {
-    flex-direction: column;
-    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
     gap: 0.5rem;
+  }
+
+  .menu-item-title {
+    font-size: 1.05rem;
+  }
+
+  .menu-item-price {
+    font-size: 1rem;
+  }
+
+  .menu-item-desc {
+    font-size: 0.82rem;
+    margin-bottom: 0.5rem;
   }
 
   /* Footer Bottom */
@@ -81,6 +200,21 @@
 
   .featured-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Large Tablets & Medium Screens (576px to 1100px) */
+@media (min-width: 576px) and (max-width: 1100px) {
+  .hero-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem 2rem;
+    padding: 1.25rem 2rem;
+    max-width: 850px;
+  }
+
+  .hero-highlight-divider {
+    display: none;
   }
 }
 

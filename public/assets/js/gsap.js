@@ -20,41 +20,35 @@ document.addEventListener('DOMContentLoaded', () => {
 function initHeroAnimations() {
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
-  // Hero title fade up and track letter spacing
   if (document.querySelector('.hero-title')) {
-    tl.from('.hero-title', {
-      duration: 1.5,
-      y: 60,
-      opacity: 0,
-      delay: 1.0 // Wait after loader starts fading
-    });
+    tl.fromTo('.hero-title', 
+      { y: 25, opacity: 0 }, 
+      { duration: 0.7, y: 0, opacity: 1, delay: 0.05 }
+    );
   }
 
-  // Hero subtitle fade in
   if (document.querySelector('.hero-subtitle')) {
-    tl.from('.hero-subtitle', {
-      duration: 1.2,
-      y: 30,
-      opacity: 0
-    }, '-=1.0');
+    tl.fromTo('.hero-subtitle', 
+      { y: 15, opacity: 0 }, 
+      { duration: 0.6, y: 0, opacity: 1 }, 
+      '-=0.4'
+    );
   }
 
-  // Hero buttons reveal
   if (document.querySelector('.hero-btn-container')) {
-    tl.from('.hero-btn-container .btn', {
-      duration: 1.0,
-      y: 20,
-      opacity: 0,
-      stagger: 0.2
-    }, '-=0.8');
+    tl.fromTo('.hero-btn-container .btn', 
+      { y: 15, opacity: 0 }, 
+      { duration: 0.6, y: 0, opacity: 1, stagger: 0.1 }, 
+      '-=0.3'
+    );
   }
 
-  // Scroll indicator fade
-  if (document.querySelector('.scroll-indicator')) {
-    tl.from('.scroll-indicator', {
-      duration: 0.8,
-      opacity: 0
-    }, '-=0.4');
+  if (document.querySelector('.hero-highlights')) {
+    tl.fromTo('.hero-highlights', 
+      { y: 20, opacity: 0 }, 
+      { duration: 0.7, y: 0, opacity: 1 }, 
+      '-=0.3'
+    );
   }
 }
 
@@ -62,15 +56,6 @@ function initHeroAnimations() {
    2. Scroll-Triggered Section Reveals
    ========================================================================== */
 function initScrollTriggerReveals() {
-  // Header / Navigation entry fade
-  gsap.from('.header', {
-    duration: 1.0,
-    y: -40,
-    opacity: 0,
-    ease: 'power2.out',
-    delay: 0.2
-  });
-
   // Reveal Section Headers
   const sectionHeaders = document.querySelectorAll('.section-header');
   sectionHeaders.forEach(header => {

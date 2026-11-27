@@ -29,12 +29,6 @@
     <div id="scroll-progress" class="scroll-progress-bar"></div>
   </div>
 
-  <!-- Preloader Screen -->
-  <div id="loader" class="loader-overlay">
-    <div class="loader-logo">Saffron <span>Table</span></div>
-    <div class="spinner"></div>
-  </div>
-
   <!-- Transparent Sticky Navbar -->
   <header id="header" class="header">
     <div class="container nav-container">
@@ -83,18 +77,63 @@
       <img class="hero-media-bg" src="assets/images/hero_bg.png" alt="Luxury restaurant atmosphere">
     </div>
     <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <h1 class="hero-title">Experience the Art of Fine Dining</h1>
-      <p class="hero-subtitle">Every dish tells a story crafted with passion, tradition, and innovation.</p>
-      <div class="hero-btn-container">
-        <a href="reservation.html" class="btn btn-secondary btn-gradient">Reserve Table</a>
-        <a href="menu.html" class="btn btn-primary btn-gold-glow">Explore Menu</a>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Experience the Art of <span class="gold-gradient-text">Fine Dining</span></h1>
+        <p class="hero-subtitle">Every dish tells a timeless story, crafted with passion, heritage spices, and culinary innovation.</p>
+        <div class="hero-btn-container">
+          <a href="reservation.html" class="btn btn-gold-solid">Reserve Table</a>
+          <a href="menu.html" class="btn btn-outline-light">Explore Menu</a>
+        </div>
+      </div>
+
+      <!-- Luxury Highlights Bar (Eliminates dead space with restaurant highlights) -->
+      <div class="hero-highlights">
+        <div class="hero-highlight-item">
+          <div class="highlight-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="highlight-info">
+            <span class="highlight-title">Award-Winning Craft</span>
+            <span class="highlight-sub">Michelin-Inspired Indian Flavours</span>
+          </div>
+        </div>
+        <div class="hero-highlight-divider"></div>
+        <div class="hero-highlight-item">
+          <div class="highlight-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="highlight-info">
+            <span class="highlight-title">BKC, Mumbai</span>
+            <span class="highlight-sub">G-Block, Bandra Kurla Complex</span>
+          </div>
+        </div>
+        <div class="hero-highlight-divider"></div>
+        <div class="hero-highlight-item">
+          <div class="highlight-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="highlight-info">
+            <span class="highlight-title">Lunch & Dinner</span>
+            <span class="highlight-sub">12:00 PM – 3:30 PM • 7:00 PM – 11:30 PM</span>
+          </div>
+        </div>
+        <div class="hero-highlight-divider"></div>
+        <div class="hero-highlight-item">
+          <div class="highlight-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 22h8M12 17v5M5 2h14v3a7 7 0 0 1-14 0V2z"/></svg>
+          </div>
+          <div class="highlight-info">
+            <span class="highlight-title">Curated Cellar</span>
+            <span class="highlight-sub">Sommelier Wine & Craft Cocktails</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- 2. Featured Dishes Section -->
-  <section class="section-padding">
+  <section id="featured-dishes" class="section-padding">
     <div class="container">
       <div class="section-header">
         <span class="subtitle">Culinary Highlights</span>
@@ -260,7 +299,7 @@
         <!-- Main Course 2 -->
         <div class="menu-item-row" data-category="main-course" style="display: none;">
           <div class="menu-item-img">
-            <img src="https://images.unsplash.com/photo-1585938338392-50a59970d2ee?w=150&auto=format&fit=crop&q=80" alt="Dal Makhani">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=300&auto=format&fit=crop&q=80" alt="Dal Makhani">
           </div>
           <div class="menu-item-info">
             <div class="menu-item-head">
